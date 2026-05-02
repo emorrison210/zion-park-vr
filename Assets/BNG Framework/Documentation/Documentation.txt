@@ -1,0 +1,7 @@
+add chance of rain or other weather with corresponding ambient sounds when going through a teleport
+
+
+
+bird noises on ridge sound really loud and should be wind instead
+
+make the player a little slower
