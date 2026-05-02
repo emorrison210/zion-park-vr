@@ -100,7 +100,7 @@ After opening the project, Unity will show missing asset warnings. Import each p
 ### 5. Run the Experience
 
 - Connect your VR headset
-- Open `Assets/Scenes/ZionPark.unity`
+- Open `Assets/Scenes/MainMenu.unity` or `Assets/Scenes/ZionPark.unity`
 - Press **Play** in the Unity Editor, or build to your headset via **File → Build Settings**
 - Make sure the Flask server is running before starting
 
